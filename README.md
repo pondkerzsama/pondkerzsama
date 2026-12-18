@@ -1,6 +1,6 @@
 # Hi, I'm Preechaporn Jeksoongnoen 👋
 
-3rd-year Computer Science student at **Kasetsart University, Sriracha Campus**, looking for a **Software Developer internship**. I enjoy tracing bugs to their root cause, understanding how the parts of a system fit together, and coordinating work within a team.
+3rd-year Computer Science student at **Kasetsart University, Sriracha Campus**. Experience in C# and ASP.NET from a software developer internship on an ERP system. Projects and experience are listed below.
 
 ## 🛠 Tech Stack
 
